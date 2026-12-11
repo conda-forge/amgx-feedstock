@@ -1,6 +1,6 @@
 {% set name = "amgx" %}
 {% set version = "2.5.0" %}
-{% set build = 0 %}
+{% set build = 1 %}
 
 {% set mpi = mpi or 'nompi' %}
 # prioritize nompi variant
